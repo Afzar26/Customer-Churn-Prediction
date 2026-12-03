@@ -52,6 +52,8 @@ The tuned XGBoost model achieved the following results:
 | F1-score | 62.85% |
 | ROC-AUC | 84.67% |
 
+---
+
 ## Key Observation
 The tuned XGBoost model achieved 80.75% recall, making it useful for identifying customers who are likely to churn. Recall is particularly important in this project because missing potential churners can result in lost business opportunities.
 
@@ -59,5 +61,23 @@ The tuned XGBoost model achieved 80.75% recall, making it useful for identifying
 - `customer_churn_prediction.ipynb` – Data analysis, preprocessing, model training, and evaluation.
 - `README.md` – Project documentation.
 
+## Project Visualizations
+
+### 1. Model Performance Comparison
+![Model Comparison](images/model_comparison.png)
+
+### 2. Confusion Matrix
+![Confusion Matrix](images/confusion_matrix.png)
+
+### 3. ROC Curve
+![ROC Curve](images/ROC_AUC_curve.png)
+
 ## Conclusion
 This project demonstrates how machine learning can support customer retention by identifying customers who may be likely to leave a telecommunications service. The results can help businesses plan targeted retention strategies.
+
+## Author
+
+**Afzar**
+
+- GitHub: [@Afzar26](https://github.com/Afzar26)
+- Project: [Customer Churn Prediction](https://github.com/Afzar26/Customer-Churn-Prediction)
